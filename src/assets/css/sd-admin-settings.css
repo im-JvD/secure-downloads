@@ -1,0 +1,1419 @@
+/**
+ * Secure Downloads — Admin Settings Page Styles.
+ *
+ * Rounded top tabs, two-column panel, toggle switches, RTL-aware,
+ * responsive design for Settings > General / Providers / Tools.
+ */
+
+/* =========================================================================
+ * Top-level tab bar (rounded, mint-white)
+ * ========================================================================= */
+/*
+ * Tab row: the tabs sit on the inline-start edge and the cross-navigation
+ * buttons on the opposite edge of the same strip.
+ */
+.sd-tabs-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 16px 0;
+    padding: 6px;
+    background: #f6f7f7;
+    border-radius: 10px;
+}
+
+.sd-tabs.sd-tabs--top {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    border-radius: 0;
+}
+
+.sd-tabs-quick-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-inline-start: auto;
+}
+
+/* Match the dashboard button radius. */
+.sd-tabs-quick-links .button {
+    border-radius: 6px;
+}
+
+.sd-tab.sd-tab--top {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 110px;
+    padding: 9px 18px;
+    border-radius: 8px;
+    background: transparent;
+    color: #4a5568;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 13px;
+    line-height: 1.4;
+    transition: background 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+    border: 1px solid transparent;
+}
+
+.sd-tab.sd-tab--top:hover {
+    background: #fff;
+    color: #2271b1;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.sd-tab.sd-tab--top.sd-tab--active {
+    background: #2271b1;
+    color: #fff;
+    border-color: #2271b1;
+    box-shadow: 0 2px 6px rgba(34, 113, 177, 0.25);
+}
+
+.sd-tab.sd-tab--top.sd-tab--active:hover {
+    background: #135e96;
+    color: #fff;
+    border-color: #135e96;
+}
+
+/* =========================================================================
+ * Two-column container
+ * ========================================================================= */
+.sd-settings-container {
+    width: 98%;
+    max-width: 100%;
+    margin: 16px auto 0;
+    background: #fff;
+    border: 1px solid #e0e4e9;
+    border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+    overflow: hidden;
+    /*
+     * No hardcoded direction: the container inherits the admin document
+     * direction (is_rtl). The flex layout below therefore places the sidebar
+     * on the right in Persian and on the left in English automatically.
+     */
+}
+
+/* =========================================================================
+ * Header action bar (Save / Reset / + New Profile)
+ * ========================================================================= */
+.sd-settings-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 14px 20px;
+    border-bottom: 1px solid #f0f0f1;
+    background: #fafbfc;
+}
+
+.sd-settings-header__title {
+    font-size: 15px;
+    font-weight: 700;
+    color: #1d2327;
+}
+
+.sd-settings-header__subtitle {
+    font-size: 12px;
+    color: #646970;
+    margin-top: 3px;
+    font-weight: 400;
+}
+
+.sd-settings-header__actions {
+    display: inline-flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.sd-settings-header__actions .button {
+    border-radius: 6px;
+    min-height: 34px;
+    line-height: 2.1;
+}
+
+.sd-settings-header__actions .button-primary {
+    background: #2271b1;
+    border-color: #2271b1;
+}
+
+.sd-settings-header__actions .button-primary:hover {
+    background: #135e96;
+    border-color: #135e96;
+}
+
+/*
+ * Header actions are always present in the DOM and toggled per tab via the
+ * `hidden` attribute. WordPress's own `.button { display: inline-block }`
+ * rule overrides the user-agent `[hidden] { display: none }`, so without an
+ * explicit !important rule the hidden buttons would still be visible on the
+ * tabs where they must not appear.
+ */
+.sd-settings-header__actions [hidden] {
+    display: none !important;
+}
+
+.sd-btn-add {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+/* =========================================================================
+ * Two-column body
+ * ========================================================================= */
+.sd-settings-body {
+    display: flex;
+    min-height: 460px;
+    width: 100%;
+}
+
+.sd-settings-container,
+.sd-settings-container * {
+    box-sizing: border-box;
+}
+
+/* Sidebar (vertical sub-tabs) */
+.sd-settings-sidebar {
+    width: auto;
+    min-width: 180px;
+    max-width: 280px;
+    flex: 0 0 auto;
+    border-inline-end: 1px solid #f0f0f1;
+    padding: 12px 0;
+    background: #fcfcfc;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.sd-settings-sidebar__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.sd-settings-sidebar__item {
+    display: block;
+}
+
+.sd-settings-sidebar__link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    margin: 2px 8px;
+    border-radius: 6px;
+    color: #4a5568;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.12s ease, color 0.12s ease;
+    border: none;
+    background: transparent;
+    width: calc(100% - 16px);
+    text-align: start;
+}
+
+.sd-settings-sidebar__link:hover {
+    background: #f0f6fc;
+    color: #2271b1;
+}
+
+.sd-settings-sidebar__link.sd-sidebar-item--active {
+    background: #2271b1;
+    color: #fff;
+}
+
+.sd-settings-sidebar__link.sd-sidebar-item--active:hover {
+    background: #135e96;
+    color: #fff;
+}
+
+.sd-settings-sidebar__icon {
+    width: 20px;
+    height: 20px;
+    border-radius: 4px;
+    background: #fff;
+    border: 1px solid rgba(34, 113, 177, 0.35);
+    color: #2271b1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.sd-settings-sidebar__icon svg {
+    display: block;
+}
+
+.sd-settings-sidebar__link.sd-sidebar-item--active .sd-settings-sidebar__icon {
+    background: #fff;
+    border-color: rgba(34, 113, 177, 0.45);
+    color: #2271b1;
+}
+
+.sd-settings-sidebar__group-label {
+    padding: 10px 16px 4px;
+    font-size: 11px;
+    font-weight: 600;
+    color: #8c8f94;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+/* Profile items in Providers sidebar */
+.sd-sidebar-profile {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.sd-sidebar-profile__name {
+    font-weight: 500;
+}
+
+.sd-sidebar-profile__meta {
+    font-size: 11px;
+    opacity: 0.8;
+}
+
+.sd-sidebar-profile__dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    display: inline-block;
+    flex-shrink: 0;
+    margin-top: 5px;
+}
+
+.sd-sidebar-profile__dot--active {
+    background: #00a32a;
+}
+
+.sd-sidebar-profile__dot--inactive {
+    background: #c3c4c7;
+}
+
+/* Content area */
+.sd-settings-content {
+    flex: 1;
+    padding: 20px 24px;
+    min-width: 0;
+    overflow-x: auto;
+}
+
+.sd-settings-panel {
+    width: 100%;
+    max-width: 100%;
+}
+
+.sd-settings-panel__loading {
+    padding: 40px;
+    text-align: center;
+    color: #646970;
+}
+
+.sd-settings-panel__spinner {
+    display: inline-block;
+    width: 28px;
+    height: 28px;
+    border: 3px solid #d5d9de;
+    border-top-color: #2271b1;
+    border-radius: 50%;
+    animation: sd-spin 0.8s linear infinite;
+    margin-bottom: 10px;
+}
+
+@keyframes sd-spin {
+    to { transform: rotate(360deg); }
+}
+
+/* =========================================================================
+ * Field rows (label right, control left)
+ * ========================================================================= */
+.sd-field-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /*
+     * Wrapping lets a full-width child (the per-choice hint) drop onto its
+     * own line beneath both columns instead of stretching the row.
+     */
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 16px 0;
+    border-bottom: 1px solid #f0f0f1;
+}
+
+.sd-field-row:last-child {
+    border-bottom: none;
+}
+
+/* Dangerous-setting row (e.g. local-test mode) — visible warning tint. */
+.sd-field-row--dangerous {
+    background: #fcf0e9;
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin: 8px -16px;
+    border-bottom: 1px solid #f0c6ae;
+}
+
+.sd-field-row--dangerous .sd-field-row__label {
+    color: #8a2410;
+}
+
+.sd-badge {
+    display: inline-flex;
+    align-items: center;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 999px;
+    line-height: 1.4;
+}
+
+.sd-badge--warning {
+    background: #d63638;
+    color: #fff;
+}
+
+.sd-field-row__label-wrap {
+    flex: 1;
+    min-width: 200px;
+    padding-inline-start: 4px;
+}
+
+.sd-field-row__label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #1d2327;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    line-height: 1.6;
+}
+
+.sd-field-row__description {
+    display: block;
+    font-size: 12px;
+    font-weight: 400;
+    color: #646970;
+    margin-top: 4px;
+}
+
+.sd-field-row__control {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.sd-field-row__control input[type="number"],
+.sd-field-row__control input[type="text"],
+.sd-field-row__control input[type="url"],
+.sd-field-row__control select,
+.sd-field-row__control textarea {
+    border-radius: 6px;
+    border: 1px solid #c3c4c7;
+    padding: 6px 10px;
+    min-width: 120px;
+    font-variant-numeric: tabular-nums;
+}
+
+.sd-field-row__control input[type="number"]:focus,
+.sd-field-row__control input[type="text"]:focus,
+.sd-field-row__control input[type="url"]:focus,
+.sd-field-row__control select:focus,
+.sd-field-row__control textarea:focus {
+    border-color: #2271b1;
+    box-shadow: 0 0 0 1px #2271b1;
+    outline: 2px solid transparent;
+}
+
+.sd-field-unit {
+    font-size: 12px;
+    color: #646970;
+    white-space: nowrap;
+}
+
+.sd-standalone-number {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.sd-conditional-input {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-inline-end: 4px;
+}
+
+.sd-conditional-input[hidden] {
+    display: none !important;
+}
+
+/* Toggle+number combo layout */
+.sd-toggle-group {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.sd-toggle__label {
+    font-size: 12px;
+    font-weight: 500;
+    color: #8c8f94;
+    user-select: none;
+    transition: color 0.15s ease;
+}
+
+.sd-toggle__label--active {
+    color: #2271b1;
+    font-weight: 600;
+}
+
+.sd-toggle-state--inactive.sd-toggle-group .sd-toggle__label--off.sd-toggle__label--active {
+    color: #992e2e;
+}
+
+/* =========================================================================
+ * Toggle switch (iOS-style)
+ * ========================================================================= */
+.sd-toggle {
+    position: relative;
+    display: inline-block;
+    width: 44px;
+    height: 24px;
+    flex-shrink: 0;
+}
+
+.sd-toggle input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+    position: absolute;
+}
+
+.sd-toggle__slider {
+    position: absolute;
+    cursor: pointer;
+    inset: 0;
+    background: #c3c4c7;
+    border-radius: 24px;
+    transition: background 0.2s ease;
+}
+
+.sd-toggle__slider::before {
+    content: "";
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    inset-inline-start: 3px;
+    top: 3px;
+    background: #fff;
+    border-radius: 50%;
+    transition: transform 0.2s ease;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.sd-toggle input:checked + .sd-toggle__slider {
+    background: #2271b1;
+}
+
+/* Checked: the knob slides toward the inline end (right in LTR, left in RTL). */
+.sd-toggle input:checked + .sd-toggle__slider::before {
+    transform: translateX(20px);
+}
+
+[dir="rtl"] .sd-toggle input:checked + .sd-toggle__slider::before {
+    transform: translateX(-20px);
+}
+
+.sd-toggle input:focus-visible + .sd-toggle__slider {
+    box-shadow: 0 0 0 3px rgba(34, 113, 177, 0.25);
+}
+
+/* =========================================================================
+ * Help tooltip icon (reuses dashboard .sd-tip pattern, restyled for settings)
+ * ========================================================================= */
+.sd-help {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #2271b1;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: help;
+    flex-shrink: 0;
+    vertical-align: middle;
+}
+
+/*
+ * The visible bubble is rendered on <body> by sd-admin-tooltip.js, so these
+ * rules only need to survive as a no-JavaScript fallback. They are kept
+ * anchored to the inline-start edge (RTL-safe: left in RTL, right in LTR)
+ * and capped in width so the fallback cannot widen its column either.
+ */
+.sd-help:hover::after {
+    content: attr(data-sd-tooltip);
+    position: absolute;
+    bottom: calc(100% + 8px);
+    inset-inline-start: 0;
+    inset-inline-end: auto;
+    transform: none;
+    background: #1d2327;
+    color: #fff;
+    text-align: start;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 400;
+    white-space: normal;
+    width: max-content;
+    max-width: min(260px, 60vw);
+    z-index: 99999;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+    pointer-events: none;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.sd-help:hover::before {
+    content: "";
+    position: absolute;
+    bottom: calc(100% + 2px);
+    /* Arrow aligned to the start edge of the tooltip (points to the ? icon). */
+    inset-inline-start: 3px;
+    border-width: 6px 6px 0 6px;
+    border-style: solid;
+    border-color: #1d2327 transparent transparent transparent;
+    z-index: 99999;
+    pointer-events: none;
+}
+
+/*
+ * Once the script is active the CSS fallback must not double up with the
+ * body-level bubble.
+ */
+.sd-tooltip-js .sd-help:hover::after,
+.sd-tooltip-js .sd-help:hover::before {
+    content: none;
+    display: none;
+}
+
+/* =========================================================================
+ * Notices inside settings panel
+ * ========================================================================= */
+.sd-settings-notice {
+    padding: 10px 14px;
+    border-radius: 6px;
+    margin-bottom: 14px;
+    font-size: 13px;
+    border-inline-start: 4px solid;
+    background: #fff;
+}
+
+.sd-settings-notice--success {
+    border-color: #00a32a;
+    background: #edfaef;
+    color: #155724;
+}
+
+.sd-settings-notice--error {
+    border-color: #d63638;
+    background: #fcf0f1;
+    color: #721c24;
+}
+
+.sd-settings-notice--warning {
+    border-color: #dba617;
+    background: #fcf9e8;
+    color: #856404;
+}
+
+.sd-settings-notice--info {
+    border-color: #2271b1;
+    background: #f0f6fc;
+    color: #2271b1;
+}
+
+/* =========================================================================
+ * Section heading within content
+ * ========================================================================= */
+.sd-section-heading {
+    margin: 0 0 4px 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: #1d2327;
+}
+
+.sd-section-description {
+    margin: 0 0 18px 0;
+    font-size: 13px;
+    color: #646970;
+}
+
+/* =========================================================================
+ * Placeholder state shown when a profile has no selectable content.
+ * ========================================================================= */
+.sd-placeholder {
+    padding: 40px 20px;
+    text-align: center;
+    color: #646970;
+    border: 1px dashed #c3c4c7;
+    border-radius: 8px;
+    background: #fafbfc;
+}
+
+.sd-placeholder__icon {
+    color: #2271b1;
+    margin-bottom: 10px;
+    opacity: 0.55;
+}
+
+.sd-placeholder__title {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #1d2327;
+}
+
+.sd-placeholder__text {
+    font-size: 13px;
+    max-width: 520px;
+    margin: 0 auto;
+}
+
+/* =========================================================================
+ * Two-choice segmented toggle (Text vs Button etc.)
+ * ========================================================================= */
+.sd-choice-toggle {
+    display: inline-flex;
+    align-items: center;
+    /* Sits closer to its label than the default row gap. */
+    margin-inline-start: -8px;
+}
+
+/*
+ * Two equal columns, sized by the wider of the two labels.
+ *
+ * The sliding thumb is positioned with 50% maths, so the halves must be
+ * exactly equal. With intrinsic (inline-flex) sizing the halves follow their
+ * own text length — with labels of very different widths (for example
+ * "واکشی هنگام کلیک" vs "درون‌خطی") the thumb then covers part of one label
+ * and spills past the other. A 1fr 1fr grid makes both halves identical
+ * regardless of the label text or the active language.
+ */
+.sd-choice-toggle__track {
+    position: relative;
+    display: inline-grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 0;
+    padding: 3px;
+    margin: 0;
+    border: 0;
+    border-radius: 20px;
+    background: #f0f0f1;
+    cursor: pointer;
+    transition: background 0.2s ease;
+    min-height: 32px;
+}
+
+.sd-choice-toggle__track:focus-visible {
+    outline: 2px solid #2271b1;
+    outline-offset: 2px;
+}
+
+/*
+ * The thumb covers exactly one half, inset by the track padding on both
+ * sides so it never overlaps the neighbouring label.
+ */
+.sd-choice-toggle__thumb {
+    position: absolute;
+    top: 3px;
+    inset-inline-start: 3px;
+    width: calc(50% - 3px);
+    height: calc(100% - 6px);
+    border-radius: 17px;
+    background: #2271b1;
+    transition: inset-inline-start 0.2s ease;
+    box-shadow: 0 1px 3px rgba(34, 113, 177, 0.28);
+    pointer-events: none;
+}
+
+.sd-choice-toggle__track[aria-checked="true"] .sd-choice-toggle__thumb {
+    inset-inline-start: 50%;
+}
+
+.sd-choice-toggle__label {
+    position: relative;
+    z-index: 1;
+    display: block;
+    padding: 4px 12px;
+    font-size: 11px;
+    font-weight: 600;
+    color: #646970;
+    text-align: center;
+    user-select: none;
+    white-space: nowrap;
+    transition: color 0.2s ease;
+}
+
+.sd-choice-toggle__label.is-active {
+    color: #fff;
+}
+
+/* =========================================================================
+ * Noscript progressive-enhancement actions
+ * ========================================================================= */
+.sd-nosync-actions {
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid #f0f0f1;
+    text-align: start;
+}
+
+/* =========================================================================
+ * Danger buttons (delete / purge)
+ * ========================================================================= */
+.sd-btn-danger {
+    background: #b32d2e !important;
+    border-color: #b32d2e !important;
+    color: #fff !important;
+}
+
+.sd-btn-danger:hover {
+    background: #8f2424 !important;
+    border-color: #8f2424 !important;
+}
+
+.sd-count-badge {
+    display: inline-block;
+    min-width: 22px;
+    padding: 0 6px;
+    height: 20px;
+    line-height: 20px;
+    border-radius: 10px;
+    background: #f0f0f1;
+    color: #50575e;
+    font-size: 11px;
+    font-weight: 600;
+    text-align: center;
+    margin-inline-start: 6px;
+}
+
+.sd-settings-sidebar__link.sd-sidebar-item--active .sd-count-badge {
+    background: rgba(255, 255, 255, 0.22);
+    color: #fff;
+}
+
+/* =========================================================================
+ * Provider profile header.
+ * ========================================================================= */
+.sd-profile-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-bottom: 16px;
+    margin-bottom: 18px;
+    border-bottom: 1px solid #f0f0f1;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.sd-profile-header__main {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.sd-profile-header__title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1d2327;
+    margin: 0 0 4px 0;
+}
+
+/*
+ * Profile metadata renders as a single centered row (one line on normal
+ * widths). Each item keeps its internal value together via white-space:
+ * nowrap so labels/values never break awkwardly.
+ */
+.sd-profile-header__meta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    font-size: 12px;
+    color: #646970;
+    margin-top: 10px;
+}
+
+.sd-profile-header__meta-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    white-space: nowrap;
+}
+
+.sd-profile-header__meta-item strong {
+    color: #1d2327;
+    font-weight: 600;
+    margin-inline-start: 4px;
+}
+
+.sd-profile-header__actions {
+    display: inline-flex;
+    gap: 8px;
+}
+
+.sd-badge {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    vertical-align: middle;
+}
+
+.sd-badge--provider-local {
+    background: #e5f4ff;
+    color: #2271b1;
+}
+
+.sd-badge--provider-remote {
+    background: #f0f6fc;
+    color: #135e96;
+}
+
+.sd-badge--active {
+    background: #edfaef;
+    color: #008a20;
+}
+
+.sd-badge--inactive {
+    background: #f0f0f1;
+    color: #8c8f94;
+}
+
+.sd-badge--secret-set {
+    background: #edfaef;
+    color: #008a20;
+}
+
+.sd-badge--secret-empty {
+    background: #fcf0f1;
+    color: #b32d2e;
+}
+
+/* =========================================================================
+ * Provider profile editor
+ * ========================================================================= */
+.sd-provider-form-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid #f0f0f1;
+}
+
+/*
+ * Elements marked `hidden` inside the settings content must actually stay
+ * hidden: several author rules (e.g. .sd-field-row { display: flex }) have
+ * equal-or-higher precedence than the user-agent `[hidden]` rule, so without
+ * an explicit !important override the rows would remain visible. This covers
+ * the provider-only rows (endpoint / secret reference) and any other hidden
+ * element in the panel.
+ */
+.sd-settings-content [hidden],
+.sd-profile-remote-row[hidden] {
+    display: none !important;
+}
+
+.sd-required {
+    color: #b32d2e;
+    margin-inline-start: 2px;
+}
+
+.sd-secret-clear {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    color: #646970;
+    white-space: nowrap;
+    margin-inline-start: 8px;
+}
+
+.sd-field-row__control--grow {
+    flex: 1;
+    min-width: 200px;
+}
+
+.sd-field-row__control--grow textarea {
+    width: 100%;
+    max-width: 520px;
+}
+
+/* Provider badge inside the Providers sidebar. */
+.sd-sidebar-profile__badge {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 600;
+    line-height: 1.5;
+    padding: 0 7px;
+    border-radius: 999px;
+    background: #f0f0f1;
+    color: #50575e;
+}
+
+.sd-sidebar-profile__badge--local {
+    background: #e5f4ff;
+    color: #2271b1;
+}
+
+.sd-sidebar-profile__badge--download_host {
+    background: #eef6ff;
+    color: #135e96;
+}
+
+/* =========================================================================
+ * Tools tab
+ * ========================================================================= */
+.sd-tools-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 14px;
+    margin-top: 6px;
+}
+
+.sd-tools-group-title {
+    margin: 22px 0 8px 0;
+    font-size: 14px;
+    font-weight: 700;
+    color: #1d2327;
+}
+
+.sd-tools-group-title:first-of-type {
+    margin-top: 10px;
+}
+
+.sd-tools-card {
+    background: #fff;
+    border: 1px solid #e0e4e9;
+    border-radius: 10px;
+    padding: 16px 18px;
+}
+
+.sd-tools-card--danger {
+    border-color: #f0c6ae;
+    background: #fffaf7;
+}
+
+.sd-tools-card__head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 6px;
+}
+
+.sd-tools-card__head strong {
+    font-size: 13px;
+    color: #1d2327;
+}
+
+.sd-tools-card__count {
+    background: #f0f0f1;
+    color: #50575e;
+    font-weight: 600;
+    border-radius: 999px;
+    padding: 2px 10px;
+    font-size: 12px;
+    font-variant-numeric: tabular-nums;
+}
+
+.sd-tools-card__desc {
+    font-size: 12px;
+    color: #646970;
+    margin: 0 0 12px;
+}
+
+.sd-tools-card__controls {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.sd-tools-card .button[disabled] {
+    opacity: 0.5;
+    pointer-events: none;
+}
+
+/* =========================================================================
+ * Responsive breakpoints
+ * ========================================================================= */
+@media screen and (max-width: 960px) {
+    .sd-settings-body {
+        flex-direction: column;
+    }
+
+    .sd-settings-sidebar {
+        width: 100%;
+        max-width: none;
+        flex: 0 0 auto;
+        border-inline-end: none;
+        border-bottom: 1px solid #f0f0f1;
+        padding: 8px;
+        display: flex;
+        overflow-x: auto;
+        overflow-y: hidden;
+    }
+
+    .sd-settings-sidebar__list {
+        display: flex;
+        width: max-content;
+        max-width: none;
+        gap: 4px;
+        white-space: nowrap;
+    }
+
+    .sd-settings-sidebar__link {
+        width: auto;
+        margin: 0;
+    }
+
+    .sd-settings-content {
+        width: 100%;
+        flex: 1 1 auto;
+        padding: 16px;
+    }
+}
+
+@media screen and (max-width: 782px) {
+    .sd-settings-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .sd-settings-header__actions {
+        justify-content: flex-start;
+    }
+
+    /*
+     * Stacked layout on small screens: label first, control underneath, and
+     * (for segmented switches) the hint last. Without this the label and the
+     * control fight for the same line and wrap unpredictably — most visibly
+     * on the local-test-mode row and the link-delivery switch.
+     */
+    .sd-field-row {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+    }
+
+    .sd-field-row__label-wrap {
+        min-width: 0;
+        order: 1;
+    }
+
+    .sd-field-row__control {
+        order: 2;
+        justify-content: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .sd-choice-help {
+        order: 3;
+        padding-inline-start: 0;
+    }
+
+    /* The dangerous row keeps the same stacked order inside its tinted box. */
+    .sd-field-row--dangerous {
+        margin-inline: 0;
+    }
+
+    .sd-tab.sd-tab--top {
+        flex: 1;
+        min-width: 0;
+        padding: 8px 10px;
+        font-size: 12px;
+    }
+
+    /* Quick links drop onto their own full-width row under the tabs. */
+    .sd-tabs-bar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .sd-tabs-quick-links {
+        margin-inline-start: 0;
+        justify-content: stretch;
+    }
+
+    .sd-tabs-quick-links .button {
+        flex: 1;
+        text-align: center;
+    }
+
+    .sd-help:hover::after {
+        width: 220px;
+        inset-inline-start: 0;
+        inset-inline-end: auto;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .sd-settings-container {
+        width: 100%;
+    }
+
+    .sd-settings-content {
+        padding: 12px;
+    }
+}
+
+/* =========================================================================
+ * Responsive mobile/tablet refinements.
+ *
+ * The two-column settings UI and the horizontal top tabs must stay fully
+ * usable on phones and tablets: comfortable touch targets, no page-level
+ * horizontal overflow, and a swipeable sidebar/tab strip on the smallest
+ * screens.
+ * ========================================================================= */
+@media screen and (max-width: 782px) {
+    /* Comfortable touch targets for the horizontal top tabs. */
+    .sd-tabs--top .sd-tab--top {
+        min-height: 44px;
+        min-width: 0;
+        flex: 1 1 auto;
+    }
+
+    /* Sidebar becomes a horizontally-scrollable tap strip. */
+    .sd-settings-sidebar {
+        width: 100%;
+        max-width: none;
+        flex-basis: auto;
+        display: flex;
+        overflow-x: auto;
+        overflow-y: hidden;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: thin;
+    }
+
+    .sd-settings-sidebar__list {
+        flex-wrap: nowrap;
+        width: max-content;
+        max-width: none;
+    }
+
+    .sd-settings-sidebar__link {
+        min-height: 44px;
+        white-space: nowrap;
+    }
+
+    /*
+     * The "پروفایل‌ها" group label is a heading for a vertical list. Once the
+     * sidebar collapses into a horizontal tap strip it just consumes strip
+     * width and reads like a tab, so it is hidden on small screens.
+     */
+    .sd-settings-sidebar__group-label {
+        display: none;
+    }
+
+    /* Header action buttons become full-width tap targets. */
+    .sd-settings-header__actions {
+        width: 100%;
+    }
+
+    .sd-settings-header__actions .button {
+        flex: 1 1 auto;
+        min-height: 44px;
+        justify-content: center;
+    }
+
+    .sd-settings-content {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    .sd-settings-panel {
+        width: 100%;
+    }
+
+    /* Field controls fill the row on narrow screens. */
+    .sd-field-row__control input[type="number"],
+    .sd-field-row__control input[type="text"],
+    .sd-field-row__control input[type="url"],
+    .sd-field-row__control select {
+        min-width: 0;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    /* Choice toggle + toggle groups get a roomier touch height. */
+    .sd-choice-toggle__track {
+        min-height: 44px;
+    }
+
+    .sd-toggle-group,
+    .sd-standalone-number {
+        min-height: 44px;
+        align-items: center;
+        flex-wrap: nowrap;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    /* Keep the page from scrolling horizontally. */
+    .sd-settings-wrap,
+    .sd-settings-container {
+        overflow-x: hidden;
+        width: 100%;
+    }
+
+    /* Top tabs become a swipeable strip instead of wrapping. */
+    .sd-tabs.sd-tabs--top {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .sd-tabs--top .sd-tab--top {
+        flex: 0 0 auto;
+        min-width: 96px;
+    }
+
+    .sd-settings-content {
+        padding: 12px;
+    }
+
+    .sd-field-row {
+        padding: 12px 0;
+        gap: 6px;
+    }
+}
+
+/* -------------------------------------------------------------------------
+ * Data-retention policy block (Tools > database optimization)
+ * ------------------------------------------------------------------------- */
+.sd-retention-last-run {
+	margin: 12px 0 0;
+	color: #646970;
+	font-size: 13px;
+}
+
+/*
+ * Inline notice under a field control, used to explain that the production
+ * guard neutralizes the local test mode toggle.
+ */
+.sd-field-row__notice {
+	margin: 8px 0 0;
+	padding: 8px 10px;
+	border-radius: 6px;
+	background: #fcf3f2;
+	border: 1px solid #f0c7c2;
+	color: #8a2c22;
+	font-size: 12px;
+	line-height: 1.7;
+}
+
+/*
+ * Per-choice hint under a segmented switch (for example the download link
+ * delivery method). Explains the currently selected side.
+ *
+ * It is a direct child of .sd-field-row and claims the full row width, so a
+ * long explanation wraps normally instead of widening the (non-shrinking)
+ * control column and forcing the panel to scroll horizontally.
+ */
+.sd-choice-help {
+	flex: 0 0 100%;
+	width: 100%;
+	min-width: 0;
+	max-width: 100%;
+	box-sizing: border-box;
+	margin: 0;
+	padding-inline-start: 4px;
+	color: #646970;
+	font-size: 12px;
+	line-height: 1.9;
+	/* Long Persian sentences must never push the container wider. */
+	overflow-wrap: anywhere;
+}
+
+/* =========================================================================
+ * Shared tooltip bubble (rendered on <body> by sd-admin-tooltip.js)
+ *
+ * A position:fixed element attached to <body> is outside every scroll
+ * container and every overflow clip, so it can neither be cut off by a
+ * narrow column nor add to the scroll width of the logs table. The script
+ * clamps it to the viewport, so it never extends the page either.
+ * ========================================================================= */
+.sd-tooltip-bubble {
+	position: fixed;
+	top: 0;
+	left: 0;
+	z-index: 999999;
+	max-width: min(320px, calc(100vw - 24px));
+	padding: 8px 12px;
+	border-radius: 6px;
+	background: #1d2327;
+	color: #fff;
+	font-size: 12px;
+	font-weight: 400;
+	line-height: 1.6;
+	text-align: start;
+	box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+	pointer-events: none;
+	overflow-wrap: anywhere;
+}
+
+.sd-tooltip-bubble[hidden] {
+	display: none;
+}
+
+.sd-tooltip-bubble__arrow {
+	position: absolute;
+	top: 100%;
+	width: 0;
+	height: 0;
+	/*
+	 * Physical margin-left, not margin-inline-start: the script positions the
+	 * arrow with a physical `left` value, so a logical margin would push it
+	 * the wrong way in RTL.
+	 */
+	margin-left: -6px;
+	border-width: 6px 6px 0 6px;
+	border-style: solid;
+	border-color: #1d2327 transparent transparent transparent;
+}
+
+/* Flipped below the trigger: the arrow points up instead. */
+.sd-tooltip-bubble.is-below .sd-tooltip-bubble__arrow {
+	top: auto;
+	bottom: 100%;
+	border-width: 0 6px 6px 6px;
+	border-color: transparent transparent #1d2327 transparent;
+}
