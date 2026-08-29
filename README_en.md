@@ -1,5 +1,3 @@
-<div dir="ltr">
-  
 # SD - Link Creator
 
 <br>
@@ -26,8 +24,12 @@
   <img src="https://img.shields.io/github/downloads/im-JvD/secure-downloads/total?style=flat-square" alt="GitHub downloads (total)" />
 </p>
 
-[نسخه فارسی](README.md)
+<div dir="ltr" align="center">
 
+[نسخه فارسی](README.md)
+</div>
+
+<div dir="ltr" align="left">
 SD - Link Creator is a WordPress plugin for creating secure, controlled, and auditable download links. Users never receive the physical file path; every download request travels through the plugin's secure internal endpoint, is validated against a signed token, and is then delivered by the local or remote provider.
 
 ## Key Features
