@@ -1,6 +1,4 @@
-<div dir="rtl">
-  
-# SD - Link Creator
+ # SD - Link Creator
 
 <br>
 <br>
@@ -26,8 +24,13 @@
   <img src="https://img.shields.io/github/downloads/im-JvD/secure-downloads/total?style=flat-square" alt="GitHub downloads (total)" />
 </p>
 
+<div dir="rtl" align="center">
+  
 [English version](README_en.md)
 
+</div>
+
+<div dir="rtl" align="right">
 SD - Link Creator یک افزونه وردپرس برای ساخت لینک‌های دانلود امن، کنترل‌شده و قابل گزارش‌گیری است. کاربر به مسیر فیزیکی فایل دسترسی مستقیم ندارد؛ درخواست دانلود از مسیر امن داخلی وردپرس عبور می‌کند، با توکن امضاشده اعتبارسنجی می‌شود و سپس فایل از ارائه‌دهنده محلی یا ریموت تحویل داده می‌شود.
 
 ## قابلیت‌های کلیدی
