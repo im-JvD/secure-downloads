@@ -1,6 +1,30 @@
 <div dir="rtl">
-
+  
 # SD - Link Creator
+
+<br>
+<br>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/License-GPL%20v2-yellow?style=flat-square" alt="License: GPLv2" />
+  <img src="https://img.shields.io/badge/WordPress-6.9%2B-21759B?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress 6.0+" />
+  <img src="https://img.shields.io/github/stars/im-JvD/secure-downloads?style=flat-square" alt="GitHub stars" />
+  <img src="https://img.shields.io/github/issues/im-JvD/secure-downloads?style=flat-square" alt="GitHub issues" />
+  <img src="https://img.shields.io/github/last-commit/im-JvD/secure-downloads?style=flat-square" alt="Last commit" />
+</p>
+
+<p align="center">
+  <a href="https://t.me/WpGit">
+    <img src="https://img.shields.io/badge/Telegram-Channel-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Channel" />
+  </a>
+  <a href="https://ble.ir/WpGit">
+    <img src="https://img.shields.io/badge/Bale-Channel-00A39B?style=flat-square" alt="Bale Channel" />
+  </a>
+  <a href="https://wpgit.ir/landing/secure-downloads/">
+    <img src="https://img.shields.io/badge/Website-wpgit.ir-black?style=flat-square&logo=google-chrome&logoColor=white" alt="Website" />
+  </a>
+  <img src="https://img.shields.io/github/downloads/im-JvD/secure-downloads/total?style=flat-square" alt="GitHub downloads (total)" />
+</p>
 
 [English version](README_en.md)
 
