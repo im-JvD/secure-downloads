@@ -1,0 +1,42 @@
+# Windows / editor files
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# Logs, temporary and backup files
+*.log
+*.tmp
+*.bak
+*.zip
+*.rar
+*.7z
+backup/
+backups/
+*-backup/
+*-backup-*/
+secure-downloads-before-*/
+secure-downloads-phase-*/
+
+# Dependencies (install with Composer when needed)
+vendor/
+node_modules/
+
+# Build/package output
+dist/
+
+# Credentials and local configuration
+.env
+.env.*
+*.pem
+*.key
+
+# Local cache/runtime data
+cache/
+tmp/
+temp/
+
+# Private download files, if ever placed inside this plugin
+uploads/
+downloads/

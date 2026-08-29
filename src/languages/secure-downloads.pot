@@ -1,0 +1,1976 @@
+# Copyright (C) 2026 im-JvD
+# This file is distributed under the same license as the SD - Link Creator package.
+msgid ""
+msgstr ""
+"Project-Id-Version: SD - Link Creator 1.0.1\n"
+"Report-Msgid-Bugs-To: https://github.com/im-JvD/secure-downloads/issues\n"
+"POT-Creation-Date: 2026-08-27 16:35:14+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: secure-downloads tools/i18n\n"
+"X-Domain: secure-downloads\n"
+
+#. separator between the start and end date labels in the custom date-range summary
+#: src/includes/admin/class-admin-pages.php:1000
+msgid " تا "
+msgstr ""
+
+#. %d: number of purged rows
+#: src/includes/admin/class-admin-ajax.php:813
+#, php-format
+msgid "%d رکورد با موفقیت پاکسازی شد."
+msgstr ""
+
+#. %d: number of matching files
+#: src/includes/admin/class-admin-pages.php:2048
+#, php-format
+msgid "%d فایل یافت شد."
+msgstr ""
+
+#. %s: formatted number of downloads in the last 24 hours
+#. %s: formatted number of denied requests in the last 24 hours
+#. %s: formatted number of revoked tokens in the last 24 hours
+#. %s: formatted number of total events in the last 24 hours
+#: src/includes/admin/class-admin-pages.php:852 src/includes/admin/class-admin-pages.php:868 src/includes/admin/class-admin-pages.php:884 src/includes/admin/class-admin-pages.php:900
+#, php-format
+msgid "%s در 24 ساعت گذشته"
+msgstr ""
+
+#. %s: number of days
+#: src/includes/admin/class-admin-pages.php:1002 src/includes/admin/class-admin-pages.php:1163
+#, php-format
+msgid "%s روز گذشته"
+msgstr ""
+
+#. %s: human-readable time difference
+#: src/includes/admin/class-admin-pages.php:1277
+#, php-format
+msgid "%s پیش"
+msgstr ""
+
+#: src/includes/core/class-settings.php:447
+msgid "Access and Rate Limiting"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2528
+msgid "Base Path شامل کاراکترهای نامعتبر است."
+msgstr ""
+
+#: src/includes/core/class-settings.php:471
+msgid "Chunk size"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1220 src/includes/admin/class-admin-pages.php:1604 src/includes/admin/class-admin-pages.php:1632 src/includes/admin/class-admin-pages.php:2016
+msgid "Download Host"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2798 src/includes/admin/class-admin-settings-renderer.php:2006
+msgid "Download Host Provider"
+msgstr ""
+
+#: src/includes/core/class-settings.php:479
+msgid "Force download"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1191
+msgctxt "Gregorian calendar: Friday initial"
+msgid "ج"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1187
+msgctxt "Gregorian calendar: Monday initial"
+msgid "د"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1192
+msgctxt "Gregorian calendar: Saturday initial"
+msgid "ش"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1186
+msgctxt "Gregorian calendar: Sunday initial"
+msgid "ی"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1190
+msgctxt "Gregorian calendar: Thursday initial"
+msgid "پ"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1188
+msgctxt "Gregorian calendar: Tuesday initial"
+msgid "س"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1189
+msgctxt "Gregorian calendar: Wednesday initial"
+msgid "چ"
+msgstr ""
+
+#: src/includes/core/class-settings.php:462
+msgid "Hourly rate limit"
+msgstr ""
+
+#: src/includes/core/class-settings.php:439
+msgid "IP check"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1184
+msgctxt "Jalali calendar: Friday initial"
+msgid "ج"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1180
+msgctxt "Jalali calendar: Monday initial"
+msgid "د"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1178
+msgctxt "Jalali calendar: Saturday initial"
+msgid "ش"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1179
+msgctxt "Jalali calendar: Sunday initial"
+msgid "ی"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1183
+msgctxt "Jalali calendar: Thursday initial"
+msgid "پ"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1181
+msgctxt "Jalali calendar: Tuesday initial"
+msgid "س"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1182
+msgctxt "Jalali calendar: Wednesday initial"
+msgid "چ"
+msgstr ""
+
+#: src/includes/core/class-settings.php:423
+msgid "Link expiry"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1219 src/includes/admin/class-admin-pages.php:1600 src/includes/admin/class-admin-pages.php:1630 src/includes/admin/class-admin-pages.php:2015 src/includes/admin/class-admin-pages.php:2792 src/includes/admin/class-admin-settings-renderer.php:2005
+msgid "Local Provider"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1312
+msgid "Local: فایل‌های محلی سایت | Download Host: سرور دانلود امن با HTTPS."
+msgstr ""
+
+#: src/includes/core/class-settings.php:431
+msgid "Maximum downloads"
+msgstr ""
+
+#: src/includes/providers/class-provider-resolver.php:95
+msgid "No fallback download provider is available."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2282
+msgid "Object Key (شناسه منبع)"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1918
+msgid "Object Key (شناسه منبع) برای فایل Download Host الزامی است."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1923
+msgid "Object Key باید یک شناسه نسبی امن باشد؛ URL کامل، آدرس scheme-relative و user-info مجاز نیستند."
+msgstr ""
+
+#: src/includes/core/class-settings.php:487
+msgid "Remote Provider Runtime"
+msgstr ""
+
+#: src/includes/core/class-settings.php:494
+msgid "Remote downloads"
+msgstr ""
+
+#: src/includes/core/class-settings.php:454
+msgid "Require login"
+msgstr ""
+
+#: src/includes/admin/class-admin-menu.php:14 src/includes/admin/class-admin-menu.php:15
+msgid "SD - LC"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:804
+msgid "SD - LC — پیشخوان"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1370
+msgid "Secret Reference فعلی حذف شود."
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1236
+msgid "Secret Reference:"
+msgstr ""
+
+#: src/includes/core/class-settings.php:416
+msgid "Security Settings"
+msgstr ""
+
+#: src/includes/providers/class-provider-resolver.php:85
+msgid "The file provider is unavailable."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1012
+msgid "آبان"
+msgstr ""
+
+#. 1: localized date and time of the last cleanup, 2: number of removed tokens, 3: number of removed log rows.
+#: src/includes/admin/class-admin-settings-renderer.php:1854
+#, php-format
+msgid "آخرین پاک‌سازی: %1$s — %2$s توکن و %3$s گزارش حذف شد."
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1328
+msgid "آدرس Endpoint"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:930 src/includes/admin/class-admin-tools.php:243
+msgid "آدرس IP"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1655
+msgid "آدرس IP با توکن مطابقت ندارد."
+msgstr ""
+
+#: src/includes/public/class-download-handler.php:404
+msgid "آدرس IP با لینک دانلود مطابقت ندارد."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1013
+msgid "آذر"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1557
+msgid "آغاز دانلود"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1022
+msgid "آپریل"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1095
+msgid "آیا از بازنشانی تنظیمات این بخش به مقادیر پیش‌فرض اطمینان دارید؟"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1100
+msgid "آیا از حذف این پروفایل مطمئن هستید؟"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1701
+msgid "آیا از پاکسازی لاگ‌های قدیمی‌تر از ۳۰ روز مطمئن هستید؟"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1653
+msgid "آیا از پاکسازی همهٔ توکن‌های مصرف‌شده مطمئن هستید؟"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1644
+msgid "آیا از پاکسازی همهٔ توکن‌های منقضی‌شده مطمئن هستید؟"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1683
+msgid "آیا از پاکسازی همهٔ لاگ‌های مسدود/ردشده مطمئن هستید؟"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1692
+msgid "آیا از پاکسازی همهٔ لاگ‌های منقضی/باطل مطمئن هستید؟"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1674
+msgid "آیا از پاکسازی همهٔ لاگ‌های موفق مطمئن هستید؟"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:833 src/includes/admin/class-admin-settings-renderer.php:38
+msgid "ابزارها"
+msgstr ""
+
+#: src/includes/core/class-settings.php:344
+msgid "اتصال توکن به کاربر"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1878
+msgid "اجرای پاک‌سازی"
+msgstr ""
+
+#: src/includes/public/class-public-ajax.php:530
+msgid "احراز هویت انجام نشد."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:927 src/includes/admin/class-admin-pages.php:1216 src/includes/admin/class-admin-pages.php:2012 src/includes/admin/class-admin-pages.php:2062 src/includes/admin/class-admin-tools.php:240
+msgid "ارائه‌دهنده"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:37
+msgid "ارائه‌دهنده‌ها"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1352
+msgid "ارجاع امن (Secret Reference)"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1353
+msgid "ارجاع امن به secret store یا متغیر محیطی (فیلد write-only جهت عدم افشای توکن)."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1006
+msgid "اردیبهشت"
+msgstr ""
+
+#: src/includes/core/class-settings.php:865
+msgid "ارسال مستقیم فایل به عنوان دانلود اجباری مرورگر به‌جای نمایش آنلاین."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2512
+msgid "استفاده از Endpoint با HTTP فقط در حالت تست لوکال (local_test_mode) مجاز است. برای فعال‌سازی از تب عمومی استفاده کنید یا یک نشانی HTTPS وارد نمایید."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1016
+msgid "اسفند"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1646
+msgid "اطلاعات امنیتی توکن ناقص است."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1562
+msgid "اطلاعات امنیتی ناقص"
+msgstr ""
+
+#: src/includes/public/class-public-ajax.php:111 src/includes/public/class-public-ajax.php:145
+msgid "اطلاعات ورود صحیح نیست."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2578
+msgid "اعتبارسنجی پروفایل ذخیره‌سازی ناموفق بود. لطفاً نوع Provider، Endpoint و JSON را بررسی کنید."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:997 src/includes/admin/class-admin-pages.php:1200
+msgid "اعمال بازه"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1229 src/includes/admin/class-admin-pages.php:2003
+msgid "اعمال فیلتر"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:813 src/includes/admin/class-admin-pages.php:2006
+msgid "افزودن فایل جدید"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:328 src/includes/admin/class-admin-settings-renderer.php:1265 src/includes/admin/class-admin-settings-renderer.php:1944
+msgid "افزودن پروفایل جدید"
+msgstr ""
+
+#: src/includes/core/class-settings.php:250
+msgid "الزام ورود به حساب کاربری"
+msgstr ""
+
+#: src/includes/core/class-settings.php:336
+msgid "امضای HMAC هر لینک دانلود را هنگام تحویل فایل بررسی می‌کند و از جعل و دستکاری لینک جلوگیری می‌نماید. غیرفعال‌سازی این لایه تنها برای عیب‌یابی موقت توصیه می‌شود."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1647
+msgid "امضای امنیتی توکن نامعتبر است."
+msgstr ""
+
+#: src/includes/public/class-download-handler.php:283
+msgid "امضای امنیتی لینک دانلود نامعتبر است."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1563
+msgid "امضای توکن نامعتبر"
+msgstr ""
+
+#: src/includes/public/class-public-ajax.php:249
+msgid "امکان ثبت‌نام در این سایت غیرفعال است. لطفاً وارد حساب کاربری خود شوید."
+msgstr ""
+
+#. %d: number of dependent files
+#: src/includes/admin/class-admin-pages.php:2627
+#, php-format
+msgid "امکان حذف این پروفایل وجود ندارد؛ %d فایل وابسته به آن ثبت شده است."
+msgstr ""
+
+#: src/includes/core/class-settings.php:311
+msgid "انتخاب می‌کند که خروجی شورت‌کد [sd_download] در صفحه به صورت «دکمه دانلود با نام فایل و حجم به مگابایت» نمایش داده شود یا به صورت «لینک متنی با عنوان فایل». نمایش یا عدم نمایش حجم فایل با تنظیم جداگانه «نمایش حجم فایل در خروجی شورت‌کد» کنترل می‌شود."
+msgstr ""
+
+#: src/includes/core/class-settings.php:296
+msgid "اندازه قطعه دانلود (Chunk)"
+msgstr ""
+
+#: src/includes/core/class-settings.php:298
+msgid "اندازه هر قطعه در ارسال stream دانلود به کیلوبایت. مقادیر بین 64 تا 8192 مجاز هستند (مقادیر بزرگ‌تر رم بیشتری مصرف می‌کنند)."
+msgstr ""
+
+#: src/includes/core/class-settings.php:222
+msgid "انقضای لینک دانلود"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1026
+msgid "اوت"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1028
+msgid "اکتبر"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1408 src/includes/admin/class-admin-settings-renderer.php:1415
+msgid "ایجاد پروفایل"
+msgstr ""
+
+#: src/includes/public/class-shortcodes.php:473
+msgid "ایمیل"
+msgstr ""
+
+#: src/includes/public/class-public-ajax.php:211
+msgid "ایمیل واردشده معتبر نیست."
+msgstr ""
+
+#: src/includes/public/class-public-ajax.php:266
+msgid "این ایمیل قبلاً ثبت شده است. لطفاً وارد شوید."
+msgstr ""
+
+#: src/includes/public/class-public-ajax.php:118 src/includes/public/class-public-ajax.php:121 src/includes/public/class-public-ajax.php:207
+msgid "این فیلد الزامی است."
+msgstr ""
+
+#: src/includes/core/class-token-service.php:218 src/includes/core/class-token-service.php:249 src/includes/public/class-download-handler.php:994
+msgid "این لینک دانلود به سقف مجاز دانلود رسیده است."
+msgstr ""
+
+#: src/includes/public/class-download-handler.php:332
+msgid "این لینک دانلود قبلاً استفاده شده است."
+msgstr ""
+
+#: src/includes/public/class-download-handler.php:381
+msgid "این لینک دانلود متعلق به کاربر دیگری است."
+msgstr ""
+
+#: src/includes/public/class-download-handler.php:319
+msgid "این لینک دانلود منقضی شده است."
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:679
+msgid "این محیط از نوع تولید (production) است و حالت تست در آن بی‌اثر می‌ماند؛ همه لایه‌های امنیتی دانلود فعال باقی می‌مانند."
+msgstr ""
+
+#: src/includes/core/class-settings.php:235
+msgid "با فعال بودن این گزینه، فایل به صورت دانلود مستقیم توسط مرورگر ارسال می‌شود و از نمایش آنلاین آن در مرورگر جلوگیری می‌شود."
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1809
+msgid "با فعال بودن این گزینه، یک بار در روز داده‌های قدیمی‌تر از سن تعیین‌شده به‌صورت خودکار حذف می‌شوند. در حالت غیرفعال، هیچ حذف خودکاری انجام نمی‌شود و فقط پاک‌سازی دستی در دسترس است."
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:827 src/includes/core/class-settings.php:266
+msgid "بار در"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:312
+msgid "بازنشانی تنظیمات"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:996 src/includes/admin/class-admin-pages.php:1157
+msgid "بازه زمانی"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1747
+msgid "بازگشت به لیست"
+msgstr ""
+
+#: src/includes/public/class-shortcodes.php:215
+msgid "بایت"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:386
+msgid "بخش‌های تنظیمات"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1824 src/includes/admin/class-admin-settings-renderer.php:1841
+msgid "بدون پاک‌سازی"
+msgstr ""
+
+#. %s: national number example without the country dial code.
+#: src/includes/public/class-shortcodes.php:538 src/includes/public/class-shortcodes.php:543
+#, php-format
+msgid "بدون کد کشور؛ مثال: %s"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1329
+msgid "برای Download Host یک نشانی معتبر HTTPS بدون نام کاربری و رمز وارد شود. برای Local Provider خالی بماند."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:946
+msgid "برای استفاده از فیلترها و صفحه‌بندی بدون رفرش صفحه، جاوااسکریپت را در مرورگر فعال کنید."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2519
+msgid "برای این نوع ارائه‌دهنده، Endpoint باید یک نشانی HTTPS معتبر و بدون اطلاعات کاربری باشد."
+msgstr ""
+
+#: src/includes/public/class-download-handler.php:352 src/includes/public/class-public-ajax.php:772
+msgid "برای دانلود این فایل باید وارد حساب کاربری خود شوید."
+msgstr ""
+
+#: src/includes/public/class-shortcodes.php:352
+msgid "برای دریافت فایل، وارد حساب کاربری خود شوید یا ثبت‌نام کنید."
+msgstr ""
+
+#: src/includes/public/class-shortcodes.php:303
+msgid "برای دریافت لینک دانلود، جاوااسکریپت مرورگر را فعال کنید."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1887
+msgid "برای فایل Download Host، انتخاب پروفایل اتصال الزامی است."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1814
+msgid "برای فایل محلی، مسیر فایل الزامی است."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2793
+msgid "برای فایل‌های محلی داخل ساختار امن سایت. Endpoint برای این نوع provider استفاده نمی‌شود و باید خالی بماند."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2799
+msgid "برای هاست/سرور دانلود امن مبتنی بر HTTPS. دانلود از این ارائه‌دهنده فقط زمانی انجام می‌شود که «فعال‌سازی درگاه» در تب Providers روشن باشد."
+msgstr ""
+
+#: src/includes/core/class-update-checker.php:289
+msgid "بروزرسانی"
+msgstr ""
+
+#: src/includes/class-plugin.php:209 src/includes/public/class-shortcodes.php:332
+msgid "بستن"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:994 src/includes/admin/class-admin-pages.php:1486 src/includes/admin/class-admin-pages.php:1488
+msgid "بعدی ›"
+msgstr ""
+
+#: src/includes/core/class-settings.php:364
+msgid "به ارائه‌دهنده‌های ریموت (مانند Download Host) اجازه می‌دهد در زمان دانلود فراخوانی شوند. فقط پس از اطمینان از صحت Endpoint و Secret Reference آن را فعال کنید. دانلودهای محلی تحت تأثیر این گزینه قرار نمی‌گیرند."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1015
+msgid "بهمن"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:86 src/includes/admin/class-admin-settings-renderer.php:1738
+msgid "بهینه‌سازی دیتابیس"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2315
+msgid "به‌روزرسانی فایل"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1408 src/includes/admin/class-admin-settings-renderer.php:1415
+msgid "به‌روزرسانی پروفایل"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2311
+msgid "به‌صورت پیش‌فرض از تنظیم عمومی «حالت نمایش خروجی شورت‌کد» در بخش «دکمه و لینک» استفاده می‌شود. برای این فایل می‌توانید آن را نادیده بگیرید."
+msgstr ""
+
+#: src/includes/core/class-settings.php:879
+msgid "به‌صورت پیش‌فرض غیرفعال است. فقط پس از اعتبارسنجی Endpoint و Secret Reference آن را فعال کنید."
+msgstr ""
+
+#: src/includes/core/class-settings.php:335
+msgid "تأیید امضای امنیتی (HMAC)"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:932
+msgid "تاریخ و زمان"
+msgstr ""
+
+#: src/includes/admin/class-admin-tools.php:246
+msgid "تاریخ و زمان (UTC)"
+msgstr ""
+
+#. %s: top-level tab label
+#: src/includes/admin/class-admin-settings-renderer.php:289
+#, php-format
+msgid "تب %s"
+msgstr ""
+
+#: src/includes/admin/class-admin-ajax.php:462
+msgid "تب نامعتبر است."
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:207
+msgid "تب‌های تنظیمات"
+msgstr ""
+
+#: src/includes/core/class-settings.php:826
+msgid "تعداد دانلود مجاز؛ ۰ یعنی نامحدود"
+msgstr ""
+
+#: src/includes/public/class-download-handler.php:521 src/includes/public/class-public-ajax.php:97 src/includes/public/class-public-ajax.php:181 src/includes/public/class-public-ajax.php:588 src/includes/public/class-public-ajax.php:693 src/includes/public/class-public-ajax.php:799 src/includes/public/class-public-ajax.php:879
+msgid "تعداد درخواست‌ها بیش از حد مجاز است. لطفاً بعداً دوباره تلاش کنید."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1094
+msgid "تغییرات ذخیره‌نشده‌ای دارید. آیا مطمئن هستید که می‌خواهید این بخش را ترک کنید؟"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:989
+msgid "تلاش مجدد"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1238
+msgid "تنظیم شده"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1240
+msgid "تنظیم نشده"
+msgstr ""
+
+#: src/includes/admin/class-admin-menu.php:43 src/includes/admin/class-admin-menu.php:44 src/includes/admin/class-admin-pages.php:822 src/includes/admin/class-admin-pages.php:2039
+msgid "تنظیمات"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:162
+msgid "تنظیمات SD - LC"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1379
+msgid "تنظیمات اضافه (JSON)"
+msgstr ""
+
+#: src/includes/admin/class-admin-ajax.php:543 src/includes/admin/class-admin-ajax.php:585 src/includes/admin/class-admin-pages.php:1092
+msgid "تنظیمات با موفقیت ذخیره شد."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1096
+msgid "تنظیمات به مقادیر پیش‌فرض بازنشانی شد."
+msgstr ""
+
+#: src/includes/core/class-settings.php:799
+msgid "تنظیمات مربوط به الزام ورود، محدودیت نرخ ساعتی و رفتار دانلود فایل‌ها."
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:582
+msgid "تنظیمات مربوط به رفتار لینک‌های دانلود و نحوه ارسال فایل به مرورگر کاربر."
+msgstr ""
+
+#: src/includes/core/class-settings.php:792
+msgid "تنظیمات مربوط به زمان انقضای لینک‌ها، اتصال به IP و محدودیت تعداد دانلود."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1648
+msgid "توکن با فایل درخواست‌شده مطابقت ندارد."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1651 src/includes/admin/class-admin-pages.php:1652
+msgid "توکن به سقف مجاز دانلود رسیده یا منقضی شده است."
+msgstr ""
+
+#: src/includes/core/class-settings.php:345
+msgid "توکن صادرشده برای یک کاربر فقط توسط همان کاربر قابل استفاده است و توسط کاربر دیگر یا بازدیدکنندهٔ مهمان قابل مصرف نیست. غیرفعال‌سازی این لایه، کنترل دسترسی را ضعیف می‌کند."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1566
+msgid "توکن قبلاً مصرف شده"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1650
+msgid "توکن قبلاً مصرف شده است."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1654
+msgid "توکن متعلق به کاربر دیگری است."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1565
+msgid "توکن منقضی شده"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1649
+msgid "توکن منقضی شده است."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1558
+msgid "توکن یافت نشد"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1642
+msgid "توکن یافت نشد."
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1743
+msgid "توکن‌ها"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1649
+msgid "توکن‌های مصرف‌شده"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:876
+msgid "توکن‌های منقضی / باطل‌شده"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1640
+msgid "توکن‌های منقضی‌شده"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1641
+msgid "توکن‌هایی که زمان اعتبارشان گذشته است."
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1650
+msgid "توکن‌هایی که قبلاً استفاده شده‌اند و دیگر قابل دانلود نیستند."
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1826
+msgid "توکن‌هایی که هم مصرف‌شده یا منقضی هستند و هم بیش از این تعداد روز از ساخت آن‌ها گذشته است حذف می‌شوند. مقدار صفر یا خاموش بودن toggle یعنی توکن‌ها به‌صورت خودکار پاک نشوند."
+msgstr ""
+
+#: src/includes/public/class-shortcodes.php:582
+msgid "تکرار رمز عبور"
+msgstr ""
+
+#: src/includes/class-plugin.php:229 src/includes/public/class-public-ajax.php:225
+msgid "تکرار رمز عبور مطابقت ندارد."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1008
+msgid "تیر"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1294 src/includes/admin/class-admin-pages.php:1551
+msgid "ثبت قدیمی (Legacy)"
+msgstr ""
+
+#: src/includes/public/class-shortcodes.php:387
+msgid "ثبت‌نام"
+msgstr ""
+
+#: src/includes/public/class-public-ajax.php:237 src/includes/public/class-public-ajax.php:276
+msgid "ثبت‌نام انجام نشد. لطفاً اطلاعات واردشده را بررسی کنید."
+msgstr ""
+
+#: src/includes/public/class-shortcodes.php:603
+msgid "ثبت‌نام و دانلود"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1224 src/includes/admin/class-admin-pages.php:2028
+msgid "جستجو"
+msgstr ""
+
+#: src/includes/core/class-settings.php:326
+msgid "حالت تست (غیرفعال‌سازی همهٔ لایه‌های امنیتی)"
+msgstr ""
+
+#: src/includes/core/class-settings.php:307
+msgid "حالت نمایش خروجی شورت‌کد"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2304
+msgid "حالت نمایش شورت‌کد (برای این فایل)"
+msgstr ""
+
+#: src/includes/core/class-settings.php:319
+msgid "حجم فایل را در کنار عنوان فایل در خروجی شورت‌کد نمایش می‌دهد. این گزینه هم برای حالت دکمه و هم برای حالت متن اعمال می‌شود."
+msgstr ""
+
+#: src/includes/core/class-settings.php:285
+msgid "حداکثر تعداد درخواست دانلود از هر آدرس IP در یک ساعت برای کل فایل‌های سایت. برای جلوگیری از دانلود انبوه، اسکرپرها و حملات Brute-force روی کل سایت کاربرد دارد. در حالت غیرفعال محدودیتی اعمال نمی‌شود."
+msgstr ""
+
+#: src/includes/core/class-settings.php:270
+msgid "حداکثر دفعات دانلود مجاز برای هر کاربر یا IP از این فایل در بازه زمانی تعیین‌شده بر حسب ساعت (مثلاً ۲ بار در ۲۴ ساعت). مقدار ۰ یا خاموش بودن toggle یعنی بدون محدودیت."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2127
+msgid "حذف"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:998
+msgid "حذف بازه"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1230 src/includes/admin/class-admin-pages.php:2004
+msgid "حذف فیلترها"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1608
+msgid "حذف محدودیت‌ها"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1260
+msgid "حذف پروفایل"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1659
+msgid "حذف کامل تمام توکن‌ها. همهٔ لینک‌های دانلود صادرشده باطل می‌شوند و قابل بازگشت نیست."
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1707
+msgid "حذف کامل تمام رویدادهای ثبت‌شده. قابل بازگشت نیست."
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1580
+msgid "حذف کلیه محدودیت‌های موقت، تلاش‌های ناموفق ورود/ثبت‌نام، محدودیت‌های نرخ ساعتی و سهمیه دانلود برای یک کاربر یا آدرس IP خاص."
+msgstr ""
+
+#: src/includes/public/class-public-ajax.php:260
+msgid "حساب کاربری با این ایمیل از قبل وجود دارد. لطفاً وارد شوید."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1007
+msgid "خرداد"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1920
+msgid "خروجی اکسل راست‌به‌چپ با ارقام لاتین. در صورت نبودن ZipArchive به CSV تغییر می‌کند."
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1918
+msgid "خروجی لاگ‌ها (XLSX)"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1912
+msgid "خروجی کامل چهار جدول افزونه به همراه تنظیمات (options) به صورت فایل .sql قابل بازیابی."
+msgstr ""
+
+#: src/includes/core/class-token-service.php:269 src/includes/core/class-token-service.php:297 src/includes/core/class-token-service.php:319 src/includes/public/class-public-ajax.php:604 src/includes/public/class-public-ajax.php:830
+msgid "خطا در ایجاد لینک امن دانلود."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1090
+msgid "خطا در بارگذاری بخش."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2636
+msgid "خطا در حذف پروفایل رخ داد."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1102
+msgid "خطا در حذف پروفایل."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:988
+msgid "خطا در دریافت داده‌ها. لطفاً دوباره تلاش کنید."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1093
+msgid "خطا در ذخیره‌سازی تنظیمات."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1099
+msgid "خطا در ذخیره‌سازی پروفایل."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1104
+msgid "خطا در پاکسازی."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1665
+msgid "خطای ارسال استریم خروجی رخ داد."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1580
+msgid "خطای ارسال به خروجی"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1573
+msgid "خطای اعتبارسنجی ارائه‌دهنده"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1658
+msgid "خطای اعتبارسنجی ارائه‌دهنده رخ داد."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1578
+msgid "خطای باز کردن استریم"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1663
+msgid "خطای باز کردن استریم فایل رخ داد."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1572
+msgid "خطای تعیین ارائه‌دهنده"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1657
+msgid "خطای تعیین ارائه‌دهنده رخ داد."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1579
+msgid "خطای پیمایش استریم"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1664
+msgid "خطای پیمایش استریم فایل رخ داد."
+msgstr ""
+
+#: src/includes/class-plugin.php:197
+msgid "خطایی رخ داد. لطفاً دوباره تلاش کنید."
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:625
+msgid "خطرناک"
+msgstr ""
+
+#. %s: provider name
+#: src/includes/admin/class-admin-pages.php:1636
+#, php-format
+msgid "دانلود آغاز شد (ارائه‌دهنده: %s)."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1624
+msgid "دانلود آغاز شد."
+msgstr ""
+
+#: src/includes/core/class-settings.php:234
+msgid "دانلود اجباری"
+msgstr ""
+
+#: src/includes/public/class-shortcodes.php:49 src/includes/public/class-shortcodes.php:168 src/includes/public/class-shortcodes.php:176
+msgid "دانلود امن فایل"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1921
+msgid "دانلود خروجی لاگ‌ها"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1574
+msgid "دانلود ریموت غیرفعال"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1659
+msgid "دانلود ریموت غیرفعال است."
+msgstr ""
+
+#: src/includes/class-plugin.php:205
+msgid "دانلود شما آغاز شد."
+msgstr ""
+
+#: src/includes/public/class-shortcodes.php:177
+msgid "دانلود فایل"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1913
+msgid "دانلود پشتیبان SQL"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:844
+msgid "دانلودهای موفق"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1089
+msgid "در حال بارگذاری…"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:987
+msgid "در حال دریافت…"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1097
+msgid "در حال ذخیره پروفایل…"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1091
+msgid "در حال ذخیره…"
+msgstr ""
+
+#: src/includes/class-plugin.php:201
+msgid "در حال پردازش..."
+msgstr ""
+
+#: src/includes/public/class-shortcodes.php:622
+msgid "در حال پردازش…"
+msgstr ""
+
+#: src/includes/public/class-download-handler.php:94 src/includes/public/class-public-ajax.php:867
+msgid "درخواست دانلود نامعتبر است."
+msgstr ""
+
+#: src/includes/core/class-settings.php:282
+msgid "درخواست در ساعت"
+msgstr ""
+
+#: src/includes/core/class-settings.php:849
+msgid "درخواست در ساعت؛ ۰ یعنی بدون محدودیت"
+msgstr ""
+
+#: src/includes/public/class-public-ajax.php:352
+msgid "درخواست نامعتبر است. لطفاً صفحه را دوباره بارگذاری کنید."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:860
+msgid "درخواست‌های مسدود / رد شده"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:98 src/includes/admin/class-admin-settings-renderer.php:1902
+msgid "دریافت خروجی"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1030
+msgid "دسامبر"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:810
+msgid "دسترسی سریع:"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:73
+msgid "دسترسی و محدودیت‌های توکن"
+msgstr ""
+
+#: src/includes/core/class-settings.php:223 src/includes/core/class-settings.php:817
+msgid "دقیقه"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2308 src/includes/core/class-settings.php:310
+msgid "دکمه"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:69
+msgid "دکمه و لینک"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1014
+msgid "دی"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:320 src/includes/admin/class-admin-settings-renderer.php:1151
+msgid "ذخیره تنظیمات"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2315
+msgid "ذخیره فایل"
+msgstr ""
+
+#: src/includes/admin/class-admin-ajax.php:501
+msgid "ذخیره‌سازی AJAX برای این تب هنوز پیاده‌سازی نشده است."
+msgstr ""
+
+#: src/includes/admin/class-admin-ajax.php:513
+msgid "ذخیره‌سازی برای این بخش از تب ابزارها پشتیبانی نمی‌شود."
+msgstr ""
+
+#: src/includes/admin/class-admin-ajax.php:507
+msgid "ذخیره‌سازی برای این بخش از تب ارائه‌دهنده‌ها پشتیبانی نمی‌شود."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1666 src/includes/public/class-download-handler.php:633
+msgid "رد درخواست دانلود"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1567
+msgid "رسیدن به سقف مجاز دانلود"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:90 src/includes/admin/class-admin-settings-renderer.php:1578
+msgid "رفع محدودیت کاربر / IP"
+msgstr ""
+
+#: src/includes/public/class-shortcodes.php:420 src/includes/public/class-shortcodes.php:560
+msgid "رمز عبور"
+msgstr ""
+
+#: src/includes/class-plugin.php:225 src/includes/public/class-public-ajax.php:221
+msgid "رمز عبور باید حداقل ۸ کاراکتر باشد."
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1822 src/includes/admin/class-admin-settings-renderer.php:1839
+msgid "روز"
+msgstr ""
+
+#: src/includes/public/class-shortcodes.php:362
+msgid "روش احراز هویت"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1689
+msgid "رویدادهای توکن منقضی یا باطل‌شده."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:913
+msgid "رویدادهای ثبت‌شده"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1843
+msgid "رویدادهای ثبت‌شده قدیمی‌تر از این تعداد روز حذف می‌شوند. مقدار صفر یا خاموش بودن toggle یعنی گزارش‌ها به‌صورت خودکار پاک نشوند."
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1671
+msgid "رویدادهای دانلود موفق."
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1680
+msgid "رویدادهای مسدودشده یا ردشده."
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1698
+msgid "رویدادهایی که بیش از ۳۰ روز از ثبت آن‌ها گذشته است."
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:828 src/includes/core/class-settings.php:267
+msgid "ساعت"
+msgstr ""
+
+#: src/includes/core/class-settings.php:265
+msgid "سقف مجاز دانلود فایل"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1825
+msgid "سن نگهداری توکن‌های مصرف‌شده و منقضی"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1842
+msgid "سن نگهداری گزارش‌ها"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1027
+msgid "سپتامبر"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1560
+msgid "سیاست JSON نامعتبر"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1644
+msgid "سیاست JSON نامعتبر است."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1645
+msgid "سیاست توکن غیراستاندارد است."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1559
+msgid "سیاست توکن موجود نیست"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1643
+msgid "سیاست توکن موجود نیست."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1561
+msgid "سیاست غیراستاندارد"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:94 src/includes/admin/class-admin-settings-renderer.php:1788
+msgid "سیاست نگهداری داده"
+msgstr ""
+
+#: src/includes/admin/class-admin-ajax.php:699 src/includes/admin/class-admin-ajax.php:861
+msgid "شما اجازه انجام عملیات نگهداری را ندارید."
+msgstr ""
+
+#: src/includes/admin/class-admin-ajax.php:653
+msgid "شما اجازه حذف پروفایل را ندارید."
+msgstr ""
+
+#: src/includes/admin/class-admin-ajax.php:829
+msgid "شما اجازه دانلود خروجی را ندارید."
+msgstr ""
+
+#: src/includes/admin/class-admin-ajax.php:398 src/includes/admin/class-admin-ajax.php:432 src/includes/admin/class-admin-pages.php:741 src/includes/admin/class-admin-pages.php:1716 src/includes/admin/class-admin-pages.php:2652
+msgid "شما اجازه دسترسی به این بخش را ندارید."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2405
+msgid "شما اجازه دسترسی به مدیریت پروفایل‌های ذخیره‌سازی را ندارید."
+msgstr ""
+
+#: src/includes/admin/class-admin-ajax.php:487
+msgid "شما اجازه ذخیره‌سازی تنظیمات را ندارید."
+msgstr ""
+
+#: src/includes/admin/class-admin-ajax.php:609
+msgid "شما اجازه ذخیره‌سازی پروفایل را ندارید."
+msgstr ""
+
+#: src/includes/admin/class-admin-ajax.php:123
+msgid "شما مجاز به مشاهده لاگ‌ها نیستید."
+msgstr ""
+
+#: src/includes/public/class-shortcodes.php:495
+msgid "شماره موبایل"
+msgstr ""
+
+#: src/includes/public/class-public-ajax.php:217
+msgid "شماره موبایل معتبر نیست."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:924 src/includes/admin/class-admin-pages.php:2060 src/includes/admin/class-admin-tools.php:237
+msgid "شناسه"
+msgstr ""
+
+#: src/includes/admin/class-admin-tools.php:245
+msgid "شناسه درخواست"
+msgstr ""
+
+#: src/includes/core/class-token-service.php:192 src/includes/public/class-public-ajax.php:231 src/includes/public/class-public-ajax.php:501 src/includes/public/class-public-ajax.php:507 src/includes/public/class-public-ajax.php:667
+msgid "شناسه فایل معتبر نیست."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1225
+msgid "شناسه لاگ، شناسه یا عنوان فایل، شناسه کاربر یا IP"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2285
+msgid "شناسه نسبی و امن منبع نزد ارائه‌دهنده. URL کامل، آدرس scheme-relative و user-info مجاز نیستند."
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1587
+msgid "شناسه کاربر یا آدرس IP"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1591
+msgid "شناسه کاربری (مانند 1) یا آدرس IP (مانند 192.168.1.1) یا ایمیل/نام کاربری."
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1302
+msgid "شناسه یکتا بدون فاصله (حروف کوچک انگلیسی، عدد، خط تیره یا زیرخط)."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1010
+msgid "شهریور"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2064
+msgid "شورت‌کد"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:995 src/includes/admin/class-admin-pages.php:1467
+msgid "صفحه‌بندی رویدادها"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1570
+msgid "عدم تطابق آدرس IP"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1564
+msgid "عدم تطابق فایل"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1569
+msgid "عدم تطابق کاربر"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:931 src/includes/admin/class-admin-tools.php:244
+msgid "علت / جزئیات"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2066
+msgid "عملیات"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1103
+msgid "عملیات پاکسازی با موفقیت انجام شد."
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:36
+msgid "عمومی"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2061
+msgid "عنوان"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2235
+msgid "عنوان فایل"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2029
+msgid "عنوان، شناسه فایل یا Object Key"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2024 src/includes/admin/class-admin-pages.php:2120 src/includes/admin/class-admin-pages.php:2272 src/includes/admin/class-admin-pages.php:2293 src/includes/admin/class-admin-settings-renderer.php:757 src/includes/admin/class-admin-settings-renderer.php:844 src/includes/admin/class-admin-settings-renderer.php:1249 src/includes/admin/class-admin-settings-renderer.php:1527 src/includes/core/class-settings.php:284
+msgid "غیرفعال"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:928 src/includes/admin/class-admin-tools.php:241
+msgid "فایل"
+msgstr ""
+
+#. %d: file ID
+#: src/includes/admin/class-admin-pages.php:1323
+#, php-format
+msgid "فایل #%d"
+msgstr ""
+
+#. %d: file ID
+#: src/includes/admin/class-admin-pages.php:1341
+#, php-format
+msgid "فایل #%d (حذف شده)"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1732
+msgid "فایل با موفقیت حذف شد."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1725
+msgid "فایل با موفقیت ذخیره شد."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1851
+msgid "فایل در مسیر واردشده یافت نشد یا PHP اجازهٔ خواندن آن را ندارد. حجم و نوع فایل قابل تشخیص نیست."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1571
+msgid "فایل غیرفعال یا ناموجود"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1656
+msgid "فایل غیرفعال یا ناموجود است."
+msgstr ""
+
+#: src/includes/public/class-public-ajax.php:560 src/includes/public/class-public-ajax.php:570 src/includes/public/class-public-ajax.php:746 src/includes/public/class-shortcodes.php:85 src/includes/public/class-shortcodes.php:110
+msgid "فایل مورد نظر در حال حاضر در دسترس نیست."
+msgstr ""
+
+#: src/includes/public/class-download-handler.php:430 src/includes/public/class-download-handler.php:447 src/includes/public/class-download-handler.php:461 src/includes/public/class-download-handler.php:486 src/includes/public/class-download-handler.php:727 src/includes/public/class-download-handler.php:748 src/includes/public/class-download-handler.php:795 src/includes/public/class-download-handler.php:965 src/includes/public/class-download-handler.php:1084 src/includes/public/class-public-ajax.php:545 src/includes/public/class-public-ajax.php:717 src/includes/public/class-shortcodes.php:70
+msgid "فایل مورد نظر در دسترس نیست."
+msgstr ""
+
+#. 1: file title, 2: file ID
+#: src/includes/admin/class-admin-pages.php:1328
+#, php-format
+msgid "فایل: %1$s (#%2$d)"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2076
+msgid "فایلی مطابق فیلترهای انتخاب‌شده یافت نشد."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2075
+msgid "فایلی یافت نشد."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2046
+msgid "فایل‌های ثبت‌شده"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2246
+msgid "فایل‌های محلی داخل پوشه امن سایت نگهداری می‌شوند. فایل‌های Download Host با پروفایل اتصال و شناسه منبع (Object Key) ثبت می‌شوند."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2539
+msgid "فرمت وارد شده برای تنظیمات اضافه (JSON) نامعتبر است."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1005
+msgid "فروردین"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2023 src/includes/admin/class-admin-pages.php:2119 src/includes/admin/class-admin-pages.php:2292 src/includes/admin/class-admin-settings-renderer.php:756 src/includes/admin/class-admin-settings-renderer.php:843 src/includes/admin/class-admin-settings-renderer.php:1247 src/includes/admin/class-admin-settings-renderer.php:1530 src/includes/core/class-settings.php:283
+msgid "فعال"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1398
+msgid "فعال یا غیرفعال بودن پروفایل اتصال جهت استفاده در فایل‌ها."
+msgstr ""
+
+#: src/includes/core/class-settings.php:363
+msgid "فعال‌سازی دانلود ریموت"
+msgstr ""
+
+#: src/includes/core/class-settings.php:878
+msgid "فعال‌سازی دانلود ریموت از طریق Download Host Provider."
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1128 src/includes/admin/class-admin-settings-renderer.php:1940
+msgid "فعال‌سازی درگاه"
+msgstr ""
+
+#: src/includes/core/class-settings.php:327
+msgid "فقط برای توسعه و تست روی localhost/شبکهٔ خصوصی. با فعال شدن این حالت، تمام لایه‌های امنیتی دانلود (قفل IP، الزام ورود، اتصال به کاربر، محدودیت تعداد دانلود، محدودیت نرخ ساعتی، انقضای لینک، تأیید امضای امنیتی و محافظت SSRF) نادیده گرفته می‌شوند و Endpoint های HTTP و گواهی‌های خود-امضا (self-signed) پذیرفته می‌شوند. هشدار: هرگز این حالت را در سایت زنده (Production) فعال نکنید."
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1380
+msgid "فقط تنظیمات غیرحساس به فرمت JSON مجاز است. اطلاعات امنیتی نباید در JSON ذخیره شوند."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2278
+msgid "فقط پروفایل‌های فعال Download Host در این فهرست نمایش داده می‌شوند."
+msgstr ""
+
+#: src/includes/core/class-settings.php:840
+msgid "فقط کاربران واردشده به سایت امکان دانلود داشته باشند."
+msgstr ""
+
+#: src/includes/core/class-settings.php:251
+msgid "فقط کاربرانی که وارد سایت شده‌اند امکان دانلود فایل‌ها را خواهند داشت."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1020
+msgid "فوریه"
+msgstr ""
+
+#: src/includes/admin/class-admin-ajax.php:724
+msgid "فیلتر وضعیت لاگ نامعتبر است."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2464
+msgid "فیلدهای کلید یکتا (Profile Key)، نام و نوع ارائه‌دهنده الزامی هستند."
+msgstr ""
+
+#: src/includes/core/class-settings.php:242
+msgid "قفل IP"
+msgstr ""
+
+#: src/includes/core/class-settings.php:833
+msgid "قفل کردن لینک دانلود به آدرس IP کاربر درخواست‌دهنده."
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1750
+msgid "لاگ‌ها"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1697
+msgid "لاگ‌های قدیمی‌تر از ۳۰ روز"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1679
+msgid "لاگ‌های مسدود / رد شده"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1688
+msgid "لاگ‌های منقضی / باطل"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1670
+msgid "لاگ‌های موفق"
+msgstr ""
+
+#: src/includes/class-plugin.php:221
+msgid "لطفاً شماره موبایل را وارد کنید."
+msgstr ""
+
+#: src/includes/admin/class-admin-ajax.php:870
+msgid "لطفاً شناسه کاربر (User ID) یا آدرس IP را وارد کنید."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1765
+msgid "لطفاً عنوان فایل را وارد کنید."
+msgstr ""
+
+#: src/includes/class-plugin.php:213
+msgid "لطفاً نام کامل را وارد کنید."
+msgstr ""
+
+#: src/includes/class-plugin.php:217
+msgid "لطفاً یک ایمیل معتبر وارد کنید."
+msgstr ""
+
+#: src/includes/public/class-download-handler.php:301
+msgid "لینک دانلود با فایل درخواست‌شده مطابقت ندارد."
+msgstr ""
+
+#: src/includes/core/class-settings.php:243
+msgid "لینک دانلود فقط برای آدرس IP درخواست‌دهنده معتبر است و استفاده از آن توسط IP دیگر مسدود می‌شود."
+msgstr ""
+
+#: src/includes/public/class-download-handler.php:193 src/includes/public/class-download-handler.php:208 src/includes/public/class-download-handler.php:230 src/includes/public/class-download-handler.php:247
+msgid "لینک دانلود معتبر نیست."
+msgstr ""
+
+#: src/includes/public/class-download-handler.php:172
+msgid "لینک دانلود نامعتبر یا منقضی شده است."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1021
+msgid "مارس"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1172
+msgid "ماه بعدی"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1170
+msgid "ماه قبلی"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1577
+msgid "متادیتای ارائه‌دهنده نامعتبر"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1662
+msgid "متادیتای ارائه‌دهنده نامعتبر است."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1576
+msgid "متادیتای ارائه‌دهنده ناموجود"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1661
+msgid "متادیتای ارائه‌دهنده ناموجود است."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2309 src/includes/core/class-settings.php:309
+msgid "متن"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1600
+msgid "مثال: 5 یا 192.0.2.1 یا user@example.com"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1823 src/includes/admin/class-admin-settings-renderer.php:1840 src/includes/core/class-settings.php:224 src/includes/core/class-settings.php:268
+msgid "محدود"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1575
+msgid "محدودیت نرخ ساعتی"
+msgstr ""
+
+#: src/includes/core/class-settings.php:281
+msgid "محدودیت نرخ ساعتی (همه فایل‌ها)"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1660
+msgid "محدودیت نرخ ساعتی دانلود رد شد."
+msgstr ""
+
+#. 1: target input (ID/IP/email), 2: count of cleared restrictions
+#: src/includes/admin/class-admin-ajax.php:944
+#, php-format
+msgid "محدودیت‌های کاربر (%1$s) با موفقیت حذف شدند (%2$d مورد بازنشانی شد)."
+msgstr ""
+
+#: src/includes/core/class-settings.php:226
+msgid "مدت زمان اعتبار لینک دانلود پس از تولید به دقیقه. در حالت نامحدود لینک هرگز منقضی نمی‌شود (مقادیر بین 1 تا 43200 دقیقه یعنی 30 روز پذیرفته می‌شود)."
+msgstr ""
+
+#: src/includes/admin/class-admin-menu.php:34 src/includes/admin/class-admin-menu.php:35 src/includes/admin/class-admin-pages.php:816 src/includes/admin/class-admin-settings-renderer.php:248
+msgid "مدیریت فایل‌ها"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1740
+msgid "مدیریت فایل‌های امن"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1009
+msgid "مرداد"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:88
+msgid "مستندات"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:836
+msgid "مستندات افزونه"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:88
+msgid "مستندات این بخش"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1211 src/includes/admin/class-admin-pages.php:1688
+msgid "مسدود / رد شده"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1341
+msgid "مسیر ریشه (Base Path)"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2250
+msgid "مسیر فایل (آدرس کامل)"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1820
+msgid "مسیر فایل باید به یک فایل خوانا در پوشه امن uploads/secure-downloads اشاره کند."
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1355
+msgid "مقدار فعلی هرگز نمایش داده نمی‌شود."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1212 src/includes/admin/class-admin-pages.php:1693
+msgid "منقضی / باطل"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1023
+msgid "مه"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1011
+msgid "مهر"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1354
+msgid "مهمان"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:992 src/includes/admin/class-admin-pages.php:1454
+msgid "موردی برای نمایش وجود ندارد."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1423
+msgid "موردی مطابق فیلترهای انتخاب‌شده یافت نشد."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1210 src/includes/admin/class-admin-pages.php:1683
+msgid "موفق"
+msgstr ""
+
+#: src/includes/public/class-shortcodes.php:211
+msgid "مگابایت"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1292
+msgid "نام دلخواه و قابل‌فهم برای این پروفایل (مثال: هاست دانلود اصلی)."
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1291
+msgid "نام پروفایل"
+msgstr ""
+
+#: src/includes/public/class-shortcodes.php:405
+msgid "نام کاربری یا ایمیل"
+msgstr ""
+
+#: src/includes/public/class-shortcodes.php:452
+msgid "نام کامل"
+msgstr ""
+
+#: src/includes/core/class-settings.php:225 src/includes/core/class-settings.php:269
+msgid "نامحدود"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1698
+msgid "نامشخص"
+msgstr ""
+
+#. %s: new plugin version that is available.
+#: src/includes/core/class-update-checker.php:288
+#, php-format
+msgid "نسخه جدید %s در دسترس است."
+msgstr ""
+
+#. 1: range start, 2: range end, 3: total count
+#: src/includes/admin/class-admin-pages.php:1457
+#, php-format
+msgid "نمایش %1$d تا %2$d از %3$d رویداد"
+msgstr ""
+
+#. {from}: first row number, {to}: last row number, {total}: total rows
+#: src/includes/admin/class-admin-pages.php:991
+msgid "نمایش {from} تا {to} از {total} رویداد"
+msgstr ""
+
+#: src/includes/core/class-settings.php:318
+msgid "نمایش حجم فایل در خروجی شورت‌کد"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:915
+msgid "نمایش رویدادهای دانلود و خطاهای امنیتی با فیلتر و صفحه‌بندی بدون رفرش صفحه (25 مورد در هر صفحه)."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1029
+msgid "نوامبر"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1314
+msgid "نوع اتصال این پروفایل را مشخص می‌کند."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2239 src/includes/admin/class-admin-settings-renderer.php:1311
+msgid "نوع ارائه‌دهنده (Provider)"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1776 src/includes/admin/class-admin-pages.php:2472
+msgid "نوع ارائه‌دهنده انتخاب‌شده پشتیبانی نمی‌شود."
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1231
+msgid "نوع ارائه‌دهنده:"
+msgstr ""
+
+#: src/includes/admin/class-admin-ajax.php:845
+msgid "نوع خروجی نامعتبر است."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:926 src/includes/admin/class-admin-tools.php:239
+msgid "نوع رویداد"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1568
+msgid "نیاز به ورود کاربر"
+msgstr ""
+
+#: src/includes/admin/class-admin-ajax.php:787
+msgid "هدف پاکسازی نامعتبر است."
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1662
+msgid "هشدار: این عملیات همهٔ توکن‌ها را حذف و تمام لینک‌های دانلود را باطل می‌کند. آیا مطمئن هستید؟"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1710
+msgid "هشدار: این عملیات همهٔ لاگ‌ها را حذف می‌کند و قابل بازگشت نیست. آیا مطمئن هستید؟"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1218 src/includes/admin/class-admin-pages.php:2014
+msgid "همه ارائه‌دهنده‌ها"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1209 src/includes/admin/class-admin-pages.php:2022
+msgid "همه وضعیت‌ها"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1658
+msgid "همهٔ توکن‌ها"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1706
+msgid "همهٔ لاگ‌ها"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1424
+msgid "هیچ رویدادی در تاریخچه دانلودها ثبت نشده است."
+msgstr ""
+
+#. %s: target input (ID/IP/email)
+#: src/includes/admin/class-admin-ajax.php:951
+#, php-format
+msgid "هیچ محدودیت فعالی برای (%s) یافت نشد."
+msgstr ""
+
+#: src/includes/public/class-shortcodes.php:374
+msgid "ورود"
+msgstr ""
+
+#: src/includes/class-plugin.php:233
+msgid "ورود با موفقیت انجام شد. دانلود آغاز می‌شود."
+msgstr ""
+
+#: src/includes/public/class-shortcodes.php:348
+msgid "ورود برای دانلود"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1653
+msgid "ورود به حساب کاربری الزامی است."
+msgstr ""
+
+#: src/includes/public/class-shortcodes.php:433
+msgid "ورود و دانلود"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:925 src/includes/admin/class-admin-pages.php:1207 src/includes/admin/class-admin-pages.php:2020 src/includes/admin/class-admin-pages.php:2065 src/includes/admin/class-admin-pages.php:2289 src/includes/admin/class-admin-settings-renderer.php:1397 src/includes/admin/class-admin-settings-renderer.php:1524 src/includes/admin/class-admin-tools.php:238
+msgid "وضعیت"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1245
+msgid "وضعیت:"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2125
+msgid "ویرایش"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1645 src/includes/admin/class-admin-settings-renderer.php:1654 src/includes/admin/class-admin-settings-renderer.php:1675 src/includes/admin/class-admin-settings-renderer.php:1684 src/includes/admin/class-admin-settings-renderer.php:1693 src/includes/admin/class-admin-settings-renderer.php:1702
+msgid "پاکسازی"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1663
+msgid "پاکسازی همهٔ توکن‌ها"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1711
+msgid "پاکسازی همهٔ لاگ‌ها"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1808
+msgid "پاک‌سازی خودکار روزانه"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1790
+msgid "پاک‌سازی خودکار و دوره‌ای داده‌های قدیمی. فقط توکن‌های مصرف‌شده یا منقضی‌شده‌ای که از سن تعیین‌شده گذشته‌اند حذف می‌شوند؛ توکن‌های معتبر هرگز حذف نمی‌شوند. حذف به‌صورت دسته‌ای و کنترل‌شده انجام می‌شود تا روی جدول‌های بزرگ اختلالی ایجاد نشود."
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1876
+msgid "پاک‌سازی داده‌های قدیمی‌تر از سن تعیین‌شده اکنون اجرا شود؟"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1740
+msgid "پاک‌سازی رکوردهای منقضی و مصرف‌شده برای کاهش حجم دیتابیس. هر عملیات پیش از اجرا تأیید دومرحله‌ای می‌خواهد."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2063
+msgid "پروفایل / منبع"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2254
+msgid "پروفایل اتصال (Connection Profile)"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1899
+msgid "پروفایل انتخاب‌شده باید از نوع Download Host Provider باشد."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1912
+msgid "پروفایل انتخاب‌شده غیرفعال است. ابتدا آن را در Settings > Providers فعال کنید."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1894
+msgid "پروفایل انتخاب‌شده یافت نشد."
+msgstr ""
+
+#. %d: profile ID
+#: src/includes/admin/class-admin-settings-renderer.php:1173
+#, php-format
+msgid "پروفایل با شناسه #%d وجود ندارد یا حذف شده است."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1101 src/includes/admin/class-admin-pages.php:2642 src/includes/admin/class-admin-pages.php:2725
+msgid "پروفایل با موفقیت حذف شد."
+msgstr ""
+
+#. %d: profile ID
+#: src/includes/admin/class-admin-pages.php:2260
+#, php-format
+msgid "پروفایل حذف‌شده (#%d) — لطفاً یکی از پروفایل‌های زیر را انتخاب کنید"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1098 src/includes/admin/class-admin-pages.php:2587 src/includes/admin/class-admin-pages.php:2723
+msgid "پروفایل ذخیره‌سازی با موفقیت ذخیره شد."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2445 src/includes/admin/class-admin-pages.php:2607 src/includes/admin/class-admin-pages.php:2616
+msgid "پروفایل مورد نظر یافت نشد."
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1180
+msgid "پروفایل ناموجود"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1168
+msgid "پروفایل یافت نشد"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:414
+msgid "پروفایل‌ها"
+msgstr ""
+
+#: src/includes/admin/class-admin-menu.php:58 src/includes/admin/class-admin-menu.php:59 src/includes/admin/class-admin-pages.php:819
+msgid "پروفایل‌های ذخیره‌سازی"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1910
+msgid "پشتیبان SQL"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1904
+msgid "پشتیبان‌گیری از دیتابیس و خروجی لاگ‌ها برای نگهداری و بررسی."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2307
+msgid "پیروی از تنظیمات عمومی"
+msgstr ""
+
+#: src/includes/admin/class-admin-menu.php:25 src/includes/admin/class-admin-menu.php:26 src/includes/admin/class-admin-pages.php:2036 src/includes/admin/class-admin-settings-renderer.php:242
+msgid "پیشخوان"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1342
+msgid "پیشوند مسیر یا پوشه پایه اختیاری نزد سرور دانلود."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1019
+msgid "ژانویه"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1024
+msgid "ژوئن"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:1025
+msgid "ژوئیه"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:929 src/includes/admin/class-admin-tools.php:242
+msgid "کاربر"
+msgstr ""
+
+#. %d: user ID
+#: src/includes/admin/class-admin-pages.php:1372
+#, php-format
+msgid "کاربر #%d (حذف شده)"
+msgstr ""
+
+#. 1: user display name, 2: user ID
+#: src/includes/admin/class-admin-pages.php:1359
+#, php-format
+msgid "کاربر: %1$s (#%2$d)"
+msgstr ""
+
+#. %s: event type code
+#: src/includes/admin/class-admin-pages.php:1291
+#, php-format
+msgid "کد رویداد: %s"
+msgstr ""
+
+#: src/includes/public/class-shortcodes.php:500
+msgid "کد کشور"
+msgstr ""
+
+#: src/includes/public/class-public-ajax.php:215
+msgid "کد کشور انتخاب‌شده معتبر نیست."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:892
+msgid "کل رویدادهای ثبت‌شده"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2497
+msgid "کلید پروفایل (Profile Key) تکراری است. لطفاً یک مقدار یکتا وارد کنید."
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1301
+msgid "کلید یکتا (Profile Key)"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1227
+msgid "کلید یکتا:"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2547
+msgid "کلیدهای محرمانه یا credential نباید در settings_json ذخیره شوند. فقط تنظیمات غیرحساس را نگه دارید."
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:586
+msgid "کنترل دسترسی، محدودیت تعداد دانلود و نرخ درخواست، و تنظیمات فنی انتقال داده."
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1130 src/includes/core/class-settings.php:806
+msgid "کنترل فعال‌سازی دانلود از ارائه‌دهنده‌های ریموت. دانلودهای محلی (Local) تحت تأثیر این گزینه قرار نمی‌گیرند."
+msgstr ""
+
+#: src/includes/core/class-settings.php:297 src/includes/public/class-shortcodes.php:213
+msgid "کیلوبایت"
+msgstr ""
+
+#: src/includes/core/class-settings.php:858
+msgid "کیلوبایت (KB)"
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1267
+msgid "یک پروفایل اتصال جدید تعریف کنید. اطلاعات محرمانه فقط به صورت reference امن ذخیره می‌شوند."
+msgstr ""
+
+#: src/includes/admin/class-admin-settings-renderer.php:1181
+msgid "یک پروفایل دیگر را از فهرست سمت راست انتخاب کنید یا یک پروفایل جدید بسازید."
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:2257
+msgid "— انتخاب کنید —"
+msgstr ""
+
+#: src/includes/admin/class-admin-pages.php:993 src/includes/admin/class-admin-pages.php:1472 src/includes/admin/class-admin-pages.php:1474
+msgid "‹ قبلی"
+msgstr ""
+
